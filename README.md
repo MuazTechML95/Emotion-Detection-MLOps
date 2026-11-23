@@ -14,6 +14,11 @@ separate backend + frontend deployment.
 (port 5174) · scikit-learn · TensorFlow · YOLOv8n-face +
 OpenCV Haar detection
 
+**Live demo:** https://huggingface.co/spaces/Moiz095/emotion-detection-mlops
+— open it in any browser and test both models (text + face),
+no login needed. The live demo is a Gradio version of the same
+trained models; the full FastAPI + React app is in this repo.
+
 ## Measured results — the honest version
 
 | Test | Result |

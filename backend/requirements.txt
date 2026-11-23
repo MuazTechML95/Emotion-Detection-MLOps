@@ -1,0 +1,12 @@
+fastapi>=0.110
+uvicorn>=0.29
+scikit-learn>=1.3
+pandas>=2.0
+joblib>=1.3
+# Face endpoint (/predict-face): file upload + face detection.
+# TensorFlow is also needed for the face model - install it with
+#   pip install tensorflow-cpu
+# (kept out of this file so a text-only setup stays light).
+python-multipart>=0.0.9
+numpy>=1.24
+opencv-python-headless>=4.8,<5

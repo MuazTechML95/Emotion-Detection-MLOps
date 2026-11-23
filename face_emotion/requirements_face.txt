@@ -1,0 +1,10 @@
+# Face emotion requirements (middle level)
+# OpenCV MUST stay below 5: OpenCV 5 removed Haar cascades.
+# YOLO is the primary detector; Haar is only the fallback.
+opencv-python-headless>=4.8,<5
+opencv-python>=4.8,<5
+ultralytics>=8.0
+tensorflow>=2.15
+numpy>=1.24
+pandas>=2.0
+Pillow>=10.0

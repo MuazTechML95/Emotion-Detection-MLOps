@@ -1,0 +1,19 @@
+              precision    recall  f1-score   support
+
+       anger       0.98      0.95      0.96      1745
+     boredom       0.95      0.99      0.97      1758
+       empty       0.66      0.95      0.78      1728
+  enthusiasm       0.89      0.94      0.92      1735
+         fun       0.91      0.93      0.92      1751
+   happiness       0.69      0.66      0.68      1747
+        hate       0.91      0.95      0.93      1741
+        love       0.79      0.81      0.80      1662
+     neutral       0.41      0.33      0.37      1699
+      relief       0.89      0.92      0.91      1735
+     sadness       0.71      0.65      0.68      1711
+    surprise       0.90      0.86      0.88      1718
+       worry       0.45      0.34      0.39      1729
+
+    accuracy                           0.79     22459
+   macro avg       0.78      0.79      0.78     22459
+weighted avg       0.78      0.79      0.78     22459

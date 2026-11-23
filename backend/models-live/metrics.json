@@ -1,0 +1,22 @@
+{
+  "model_type": "extra_trees_20",
+  "accuracy": 0.7913086067946035,
+  "rows_used": 40000,
+  "rows_after_oversampling": 112294,
+  "classes": [
+    "anger",
+    "boredom",
+    "empty",
+    "enthusiasm",
+    "fun",
+    "happiness",
+    "hate",
+    "love",
+    "neutral",
+    "relief",
+    "sadness",
+    "surprise",
+    "worry"
+  ],
+  "note": "Live model: 20 trees instead of 100, accuracy almost same as full model 0.7941, size fits free hosting."
+}

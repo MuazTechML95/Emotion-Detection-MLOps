@@ -1,0 +1,15 @@
+# Optional DVC stage (requires: pip install dvc).
+# The project works without DVC; this file documents the data -> model
+# lineage for teams that use DVC for data versioning.
+stages:
+  train:
+    cmd: python -m src.train
+    deps:
+      - data/emotion.csv
+      - src/train.py
+      - src/preprocessing.py
+    outs:
+      - models/model.pkl
+      - models/vectorizer.pkl
+      - models/label_encoder.pkl
+      - models/metrics.json

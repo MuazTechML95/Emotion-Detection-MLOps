@@ -1,0 +1,84 @@
+{
+  "model": "RAF-DB CNN, middle level, 4 blocks",
+  "labels": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "sad",
+    "surprise",
+    "neutral"
+  ],
+  "epochs_planned": 30,
+  "epochs_run": 22,
+  "test_accuracy": 0.7943285703659058,
+  "test_loss": 0.6178221702575684,
+  "train_samples": 12271,
+  "test_samples": 3068,
+  "training_seconds_resume_run": 1103,
+  "note": "Training ran in two runs on the same machine (VM restart after epoch 9, resumed from checkpoint). Accuracy is measured on the full RAF-DB test split.",
+  "per_class": {
+    "angry": {
+      "precision": 0.6813,
+      "recall": 0.6728,
+      "f1": 0.677,
+      "support": 162
+    },
+    "disgust": {
+      "precision": 0.4948,
+      "recall": 0.3,
+      "f1": 0.3735,
+      "support": 160
+    },
+    "fear": {
+      "precision": 0.7333,
+      "recall": 0.4459,
+      "f1": 0.5546,
+      "support": 74
+    },
+    "happy": {
+      "precision": 0.8732,
+      "recall": 0.9468,
+      "f1": 0.9085,
+      "support": 1185
+    },
+    "sad": {
+      "precision": 0.7559,
+      "recall": 0.6736,
+      "f1": 0.7124,
+      "support": 478
+    },
+    "surprise": {
+      "precision": 0.85,
+      "recall": 0.7234,
+      "f1": 0.7816,
+      "support": 329
+    },
+    "neutral": {
+      "precision": 0.729,
+      "recall": 0.8309,
+      "f1": 0.7766,
+      "support": 680
+    }
+  },
+  "dataset": "RAF-DB (Real-world Affective Faces Database, 2017, Kaggle shuvoalok/raf-db-dataset)",
+  "split": "dataset train/test folders",
+  "train_counts_by_label": [
+    705,
+    717,
+    281,
+    4772,
+    1982,
+    1290,
+    2524
+  ],
+  "test_counts_by_label": [
+    162,
+    160,
+    74,
+    1185,
+    478,
+    329,
+    680
+  ]
+}
